@@ -1,0 +1,31 @@
+{
+  "cli_version": "0.4.3",
+  "checkpoint_id": "8a3831742208",
+  "session_id": "a27a7edd-790f-4517-b800-d56415b05e7e",
+  "strategy": "manual-commit",
+  "created_at": "2026-03-02T04:22:25.750137717Z",
+  "branch": "main",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "hello.py"
+  ],
+  "agent": "Claude Code",
+  "transcript_identifier_at_start": "11c96e75-3f4d-4ffe-9079-2c9182ee2196",
+  "token_usage": {
+    "input_tokens": 9,
+    "cache_creation_tokens": 22365,
+    "cache_read_tokens": 139160,
+    "output_tokens": 438,
+    "api_call_count": 5
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-03-02T04:22:25.688260294Z",
+    "agent_lines": 1,
+    "human_added": 84,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 85,
+    "agent_percentage": 1.1764705882352942
+  },
+  "transcript_path": ".claude/projects/-home-mabrouk-Desktop-test/a27a7edd-790f-4517-b800-d56415b05e7e.jsonl"
+}
