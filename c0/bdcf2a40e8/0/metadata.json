@@ -1,0 +1,31 @@
+{
+  "cli_version": "0.4.3",
+  "checkpoint_id": "c0bdcf2a40e8",
+  "session_id": "b4f4d520-8cf2-4a2a-aef6-a4448d587b79",
+  "strategy": "manual-commit",
+  "created_at": "2026-03-02T04:25:00.905623836Z",
+  "branch": "main",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "hello.js"
+  ],
+  "agent": "Claude Code",
+  "transcript_identifier_at_start": "0db71615-a2e8-492a-bf6d-aed86f3b9a0f",
+  "token_usage": {
+    "input_tokens": 10,
+    "cache_creation_tokens": 22509,
+    "cache_read_tokens": 171686,
+    "output_tokens": 657,
+    "api_call_count": 6
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-03-02T04:25:00.843092326Z",
+    "agent_lines": 1,
+    "human_added": 84,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 85,
+    "agent_percentage": 1.1764705882352942
+  },
+  "transcript_path": ".claude/projects/-home-mabrouk-Desktop-test/b4f4d520-8cf2-4a2a-aef6-a4448d587b79.jsonl"
+}
